@@ -1,6 +1,7 @@
 // Master Checklist
 // CANVAS_HEIGHT: 640
-// Every step of the admissions process, in twelve stages taken from the Chapter 20 planner.
+// Every step of the admissions process, in fifteen stages: three for grades 9-11 from the
+// Before Senior Year chapter, then twelve taken from the Chapter 20 planner.
 // Scout the Turtle walks the road as steps get done. Finishing a stage sets off confetti, and
 // finishing everything opens a celebration screen. Steps that not every student needs have a
 // "Doesn't apply to me" box, so 100% is reachable on any path.
@@ -17,7 +18,7 @@ const STORAGE_KEY = 'master-checklist-v1';
 const MASCOT_PATH = '../../img/mascot/';
 
 const CHAPTER_SLUGS = {
-  3: '03-finding-your-fit', 4: '04-researching-your-list', 5: '05-getting-organized',
+  0: '00-before-senior-year', 3: '03-finding-your-fit', 4: '04-researching-your-list', 5: '05-getting-organized',
   6: '06-sat-act-question', 7: '07-senior-year-course-load', 8: '08-activities-and-resume',
   9: '09-personal-essay', 10: '10-supplemental-essays', 11: '11-letters-of-recommendation',
   12: '12-common-app-coalition-app', 14: '14-understanding-financial-aid', 15: '15-scholarships',
@@ -27,6 +28,26 @@ const CHAPTER_SLUGS = {
 
 // opt: true adds the "Doesn't apply to me" box
 const STAGES = [
+  { name: '9th grade', early: true, done: '9th grade is done. Your plan is on paper, and that puts you ahead.', items: [
+    { id: 'four-year-plan', label: 'Draft a four-year course plan', ch: 0, opt: true },
+    { id: 'course-minimums', label: 'Look up college course minimums', ch: 0, opt: true },
+    { id: 'world-language', label: 'Start a world language', ch: 0, opt: true },
+    { id: 'grade-rules', label: 'Learn your school\'s grade and retake rules', ch: 0, opt: true },
+    { id: 'try-activities', label: 'Try a few activities', ch: 8, opt: true }
+  ]},
+  { name: '10th grade', early: true, done: '10th grade is done. Slow and steady gets you there.', items: [
+    { id: 'step-up', label: 'Step up to honors where you\'re ready', ch: 0, opt: true },
+    { id: 'plan-review', label: 'Check your course plan with your counselor', ch: 0, opt: true },
+    { id: 'psat-practice', label: 'Take the PSAT 10 or PSAT for practice', ch: 6, opt: true },
+    { id: 'sophomore-summer', label: 'Use the summer for a job, program or project', ch: 8, opt: true }
+  ]},
+  { name: 'Fall of junior year', early: true, done: 'Junior fall is done. The hardest year of the record is well underway.', items: [
+    { id: 'junior-schedule', label: 'Take your most challenging schedule yet', ch: 0, opt: true },
+    { id: 'psat-nmsqt', label: 'Take the PSAT/NMSQT in October', ch: 6, opt: true },
+    { id: 'test-dates', label: 'Plan your SAT or ACT dates', ch: 6, opt: true },
+    { id: 'research-list', label: 'Start a list of colleges to research', ch: 4, opt: true },
+    { id: 'senior-plan', label: 'Plan a full-core senior schedule', ch: 0, opt: true }
+  ]},
   { name: 'Spring of junior year', done: 'Spring is done. You know what you want to look for, and you have people in your corner.', items: [
     { id: 'self-assessment', label: 'Do your self-assessment', ch: 3 },
     { id: 'long-list', label: 'Start your long college list', ch: 4 },
@@ -152,7 +173,7 @@ function setup() {
     const box = createCheckbox(' ' + item.label, state[item.id] === 1);
     box.style('font-size', '15px');
     box.changed(() => setItem(item, box.checked() ? 1 : 0));
-    const link = createA('../../chapters/' + CHAPTER_SLUGS[item.ch] + '/', 'Chapter ' + item.ch, '_parent');
+    const link = createA('../../chapters/' + CHAPTER_SLUGS[item.ch] + '/', item.ch === 0 ? 'Before Senior Year' : 'Chapter ' + item.ch, '_parent');
     link.style('font-size', '12px');
     link.style('color', 'steelblue');
     let na = null;
@@ -180,11 +201,13 @@ function setup() {
   const open = firstOpenStage();
   stage = open >= 0 ? open : 0;
   if (open < 0) showMessage('Every step is done. You did this, one step at a time.', 'seagreen');
+  else if (doneCount() > 0 && STAGES.filter(s => s.early).every(s => s.items.every(it => state[it.id] === undefined)))
+    showMessage('New: the checklist now starts in 9th grade. Already past a step? Check it or mark it doesn\'t apply.', 'black');
   else if (doneCount() > 0) showMessage('Welcome back. Next up: ' + STAGES[stage].name + '.', 'black');
   scoutPos = doneCount() / rows.length;
 
   refreshControls();
-  describe('A master checklist of every college admissions step, grouped into twelve stages from spring of junior year to move-in. A road with twelve stops shows progress, with Scout the Turtle walking along it. Finishing a stage sets off confetti, and finishing every stage opens a celebration screen.');
+  describe('A master checklist of every college admissions step, grouped into fifteen stages from 9th grade to move-in. A road with fifteen stops shows progress, with Scout the Turtle walking along it. Finishing a stage sets off confetti, and finishing every stage opens a celebration screen.');
 }
 
 function loadState() {
@@ -332,7 +355,8 @@ function positionControls() {
     // Measured so a label that wraps on a very narrow screen can't cover its chapter link
     const subY = y + max(24, r.box.elt.offsetHeight + 2);
     r.link.position(34, subY);
-    if (r.na) r.na.position(100, subY - 2);
+    // Placed after the link, since "Before Senior Year" is wider than "Chapter 12"
+    if (r.na) r.na.position(34 + max(56, r.link.elt.offsetWidth + 12), subY - 2);
   });
 
   // Once everything is done there's no next step, so the celebration button takes that spot
@@ -382,7 +406,7 @@ function drawConfetti() {
   }
 }
 
-// t runs from 0 (first stop) to 11 (last stop)
+// t runs from 0 (first stop) to STAGES.length - 1 (last stop)
 function roadPoint(t) {
   const left = margin + 16, right = canvasWidth - margin - 16;
   return { x: left + (right - left) * t / (STAGES.length - 1), y: 112 + 13 * sin(t * 1.05) };
@@ -514,7 +538,7 @@ function drawFinale() {
   const w = min(canvasWidth - 40, 600);
   fill('black');
   textSize(canvasWidth < 500 ? 16 : 19);
-  text('Every step on your roadmap is done, from your first college list to move-in day. You did this, one step at a time.', canvasWidth / 2 - w / 2, 392, w);
+  text('Every step on your roadmap is done, from your first 9th-grade course plan to move-in day. You did this, one step at a time.', canvasWidth / 2 - w / 2, 392, w);
   fill('dimgray');
   textSize(canvasWidth < 500 ? 14 : 16);
   text('Scout would run a victory lap, but it may take a while.', canvasWidth / 2 - w / 2, canvasWidth < 500 ? 500 : 470, w);
