@@ -247,7 +247,7 @@ Controls (all created in setup() before positioning):
 - createInput, createSelect, and createCheckbox for each row.
 - createButton "Add course" (up to 8 rows) and "Remove last."
 - createButton "Load Emily's year" to restore defaults.
-- createButton "Show the math" toggles a line showing the sum of points × credits over the sum of credits for each readout.
+- A "How each GPA is calculated" panel always shows the sum of points × credits over the sum of credits for each readout and names the courses the core-only GPA leaves out; a Points column shows each row's grade points × credits, with non-core rows shaded.
 
 Behavior: Readouts update immediately on any change. Rows with no grade are ignored. The core-only readout shows "—" if no core course is checked.
 
