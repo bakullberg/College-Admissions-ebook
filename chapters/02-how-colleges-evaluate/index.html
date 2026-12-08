@@ -2981,7 +2981,7 @@ Learning Objective: Students will calculate an unweighted GPA from a list of cou
 - createInput, createSelect, and createCheckbox for each row.
 - createButton "Add course" (up to 8 rows) and "Remove last."
 - createButton "Load Emily's year" to restore defaults.
-- createButton "Show the math" toggles a line showing the sum of points × credits over the sum of credits for each readout.</p>
+- A "How each GPA is calculated" panel always shows the sum of points × credits over the sum of credits for each readout and names the courses the core-only GPA leaves out; a Points column shows each row's grade points × credits, with non-core rows shaded.</p>
 <p>Behavior: Readouts update immediately on any change. Rows with no grade are ignored. The core-only readout shows "—" if no core course is checked.</p>
 <p>Color scheme: readout bars in blue; the "What moved it?" value in green for increases and orange for decreases.</p>
 <p>Responsive behavior: Call updateCanvasSize() first in setup(); reposition rows and readouts on window resize; rows stack inputs vertically on narrow screens.</p>
