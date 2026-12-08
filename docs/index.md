@@ -31,7 +31,7 @@ It's written to you, the student, and it assumes you're starting from zero. Pare
 - **A [Master Checklist](master-checklist.md)** that tracks every step and celebrates with you as you finish
 - **51 interactive MicroSims** that let you try the ideas with your own numbers, like calculating your GPA, plotting your test score against a college's range, or comparing award letters
 - **A 10-question quiz** and **10 annotated references** for every chapter
-- **A [Glossary](glossary.md)** of 342 terms in plain language
+- **A [Glossary](glossary.md)** of 349 terms in plain language
 - **An [FAQ](faq.md)** with 87 common questions and answers
 - **A running example:** a senior named Emily works through the process in most chapters, and the book ends with a complete application roadmap for one real school, the University of Iowa
 

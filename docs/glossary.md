@@ -18,6 +18,14 @@ The academic record is typically the single most important part of an applicatio
 
 See also: High School Transcript, Course Rigor, Grade Point Average
 
+#### Academic Recovery
+
+The steps a student takes after a low grade or a difficult semester to rebuild their academic record and show an improving grade trend.
+
+**Example:** After a C in first-semester Algebra I, a ninth grader attends after-school math help twice a week and earns a B+ the next semester.
+
+See also: Grade Trend, Academic Record, Additional Information Section
+
 #### Acceptance
 
 An admission decision in which a college offers an applicant a place in its incoming class, usually along with instructions for replying, paying a deposit, and reviewing financial aid.
@@ -123,6 +131,14 @@ The percentage of applicants a college admits in a given year, calculated by div
 **Example:** A college that receives 20,000 applications and admits 4,000 students has a 20% admission rate.
 
 See also: Selective Admissions, Common Data Set, Reach School
+
+#### Admissions Index Projection
+
+An estimate of a future admissions index, calculated from a student's planned courses and target grades, showing which inputs can still change before the student applies.
+
+**Example:** A ninth grader with a target 3.40 GPA and 17 planned core courses projects that an ACT of 20 would reach the Regent Admission Index threshold of 245.
+
+See also: Formula-Based Admissions, Four-Year Course Plan, Grade Point Average
 
 #### Admissions Information Session
 
@@ -718,6 +734,14 @@ A deliberate approach to choosing high school classes that balances academic cha
 
 See also: Course Rigor, Balancing Rigor and Burnout, Senior Year Course Load
 
+#### Course Sequencing
+
+The order in which high school courses must be taken because each course is a prerequisite for the next.
+
+**Example:** A student who starts Algebra I in ninth grade usually reaches precalculus, not calculus, by senior year.
+
+See also: Four-Year Course Plan, Core Academic Courses, Course Rigor
+
 #### Courses and Grades Section
 
 A part of the Common App, required by some colleges, where students enter every high school course and grade from their transcript.
@@ -1170,6 +1194,14 @@ An estimate of the total cost of a degree over four years, accounting for likely
 
 See also: Net Price, Renewable Scholarship, Total Debt at Graduation
 
+#### Four-Year Course Plan
+
+A year-by-year outline of the courses a student intends to take in each subject throughout high school, built to meet or exceed the course requirements of the colleges they are considering.
+
+**Example:** A ninth grader's plan shows four years each of English and math, three years each of science and social studies, and three years of Spanish.
+
+See also: Minimum Course Requirements, Course Sequencing, Core Academic Courses
+
 #### Free Money vs. Borrowed Money
 
 The distinction between aid that never has to be repaid, like grants and scholarships, and loans that must be repaid with interest.
@@ -1215,6 +1247,22 @@ A numerical summary of a student's grades, calculated by converting each course 
 **Example:** If a student earns two A's (4 points each) and two B's (3 points each), the GPA is 3.5.
 
 See also: Weighted GPA, Unweighted GPA, Academic Record
+
+#### Grade Trend
+
+The direction in which a student's grades move from one school year to the next: rising, steady, or falling.
+
+**Example:** A student whose GPA rises from 3.1 in ninth grade to 3.9 in eleventh grade shows an upward grade trend.
+
+See also: Academic Record, Grade Point Average, Academic Recovery
+
+#### Grades 9–11 Timeline
+
+The year-by-year set of academic, testing, and activity tasks a student completes in ninth through eleventh grade to prepare for applying in senior year.
+
+**Example:** The timeline places a first four-year course plan in ninth grade and the PSAT/NMSQT in October of eleventh grade.
+
+See also: Four-Year Course Plan, Month-by-Month Planner, PSAT/NMSQT
 
 #### Graduation Rate
 
@@ -1561,6 +1609,14 @@ A quarter of students score below this range, so falling slightly under it does 
 **Example:** If a college's SAT middle 50% range is 1250-1400, a student with a 1320 sits inside it.
 
 See also: Score Benchmark Comparison, Target School, Common Data Set
+
+#### Minimum Course Requirements
+
+The number of years a college requires in each core academic subject, such as English, mathematics, science, social studies, and world language, for a student to be considered for admission.
+
+**Example:** The University of Iowa's College of Liberal Arts and Sciences requires four years of English and two years of a single world language.
+
+See also: Core Academic Courses, College-Specific Requirements, Four-Year Course Plan
 
 #### Month-by-Month Planner
 
