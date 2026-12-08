@@ -1,6 +1,6 @@
 ---
 title: Getting Ready for Fall
-description: Every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration, and summer melt, closing with the senior-year planner and a capstone roadmap for the University of Iowa.
+description: Every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration, and summer melt, closing with a planner from 9th grade to move-in and a capstone roadmap for the University of Iowa.
 generated_by: claude skill chapter-content-generator
 date: 2026-10-12 12:42:30
 version: 1.10
@@ -12,7 +12,7 @@ version: 1.10
 
 ## Summary
 
-This chapter covers every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration, and summer melt, closing with the senior-year planner and capstone roadmap. The final chapter carries students past the decision to the first day on campus. It closes by pulling the whole book into a month-by-month plan and a complete application roadmap for one real school.
+This chapter covers every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration, and summer melt, closing with a planner from 9th grade to move-in and the capstone roadmap. The final chapter carries students past the decision to the first day on campus. It closes by pulling the whole book into a month-by-month plan and a complete application roadmap for one real school.
 
 ## Concepts Covered
 
@@ -61,7 +61,7 @@ This chapter builds on concepts from:
 
 Committing to a college by May 1 can feel like the end of the process. It isn't. (Sorry.) It's the start of a different, more practical one. The months between your deposit and move-in day are full of forms and small deadlines, such as housing, orientation, health records, and course registration. They're easy to lose track of once the emotional weight of decisions has lifted and senior year is ending.
 
-This chapter carries you from your deposit to your first day on campus. You'll plan the summer transition, apply for housing and choose a roommate, register for orientation, sort out placement tests and AP credit, register for classes, complete health forms, and avoid **summer melt**, the surprisingly common problem of admitted students who never arrive. Then the book closes by pulling everything together. You'll get a month-by-month planner for senior year, a reminder to verify every policy for your own year, and a complete application roadmap for one real school, the University of Iowa, from the first spreadsheet to move-in day.
+This chapter carries you from your deposit to your first day on campus. You'll plan the summer transition, apply for housing and choose a roommate, register for orientation, sort out placement tests and AP credit, register for classes, complete health forms, and avoid **summer melt**, the surprisingly common problem of admitted students who never arrive. Then the book closes by pulling everything together. You'll get a planner that runs from 9th grade through senior year, a reminder to verify every policy for your own year, and a complete application roadmap for one real school, the University of Iowa, from the first spreadsheet to move-in day.
 
 ## Getting Ready for Fall
 
@@ -223,10 +223,13 @@ When her parents call that night, she tells them she's tired and nervous and hap
 
 ### The Month-by-Month Planner
 
-The **month-by-month planner** turns this whole book into a checklist tied to the senior-year calendar, with each month's tasks and the chapter that explains them. Use it alongside your tracker from Chapter 5. Dates are typical, so always confirm your own colleges' deadlines. To check these steps off as you go, use the interactive [Master Checklist](../../master-checklist.md). The planner starts in the spring of junior year. For the years before that, use the grade-by-grade timeline in [Before Senior Year: Building Your Transcript](../00-before-senior-year/index.md#grades-911-timeline).
+The **month-by-month planner** turns this whole book into a checklist tied to the calendar, from 9th grade through move-in, with each period's tasks and the chapter that explains them. The first three rows cover a year or a semester at a time and come from the grade-by-grade timeline in [Before Senior Year](../00-before-senior-year/index.md). From spring of junior year on, the rows follow the senior-year calendar month by month. Use it alongside your tracker from Chapter 5. Dates are typical, so always confirm your own colleges' deadlines. To check these steps off as you go, use the interactive [Master Checklist](../../master-checklist.md). The checklist follows the same stages as this table.
 
 | When | What to do | Chapters |
 |------|-----------|----------|
+| 9th grade | Draft a four-year course plan; look up college course minimums; start a world language; learn your school's grade and retake rules; try a few activities | [Before Senior Year](../00-before-senior-year/index.md), 8 |
+| 10th grade | Step up to honors where you're ready; check your course plan with your counselor; take the PSAT 10 or PSAT for practice; use the summer for a job, program or project | [Before Senior Year](../00-before-senior-year/index.md), 6, 8 |
+| Fall of junior year | Take your most challenging schedule yet; take the PSAT/NMSQT in October; plan SAT/ACT dates; start a list of colleges to research; plan a full-core senior schedule | [Before Senior Year](../00-before-senior-year/index.md), 6, 4 |
 | Spring of junior year | Self-assessment; start your long list; take first SAT/ACT; ask two teachers for letters; counselor meeting | 3, 4, 6, 11, 5 |
 | Summer before senior year | Visit colleges; narrow to a final list; open Common App account; draft activities resume and personal essay | 4, 5, 8, 9 |
 | August–September | Finalize list; plan supplements; send recommender packets; request transcripts; confirm senior schedule | 4, 10, 11, 7 |
@@ -324,7 +327,7 @@ Implementation: p5.js with createInput, createSelect, createCheckbox, and create
 - Finish **health forms and immunizations** early, and decide about health insurance before the waiver deadline.
 - Prevent **summer melt**. Respond quickly to every request, and know who to call. Most obstacles are fixable if you ask early.
 - **Summer transition planning** covers finances, your final transcript, logistics, and the personal side. **Move-in day** is the beginning, not the finish line.
-- Use the **month-by-month planner** to see the whole year. **Verify current policies** for your own year. Build a **capstone application roadmap** for each college on your list.
+- Use the **month-by-month planner** to see the whole road, from 9th grade to move-in. **Verify current policies** for your own year. Build a **capstone application roadmap** for each college on your list.
 
 !!! mascot-celebration "Roadmap complete"
     ![Scout celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }

@@ -59,10 +59,11 @@ Chapters 17–20
 17. **Waiting and Managing Anxiety** — what happens to an application after submission, and healthy ways to get through the wait, from portal checking to limiting comparison, self-care and support.
 18. **Handling Decisions** — responding to acceptances, denials, deferrals and waitlists; Early Decision release and rescinded admission; appealing aid; and seeing rejection as a question of fit.
 19. **Making Your Final Choice** — comparing offers side by side, using admitted student days and revisits, committing by May 1 with an enrollment deposit, and declining other offers the right way.
-20. **Getting Ready for Fall** — every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration and summer melt, closing with the month-by-month planner and a capstone roadmap for the University of Iowa.
+20. **Getting Ready for Fall** — every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration and summer melt, closing with a planner from 9th grade to move-in and a capstone roadmap for the University of Iowa.
 
-## Month-by-Month Senior Year Planner (in Chapter 20)
+## Planner from 9th Grade to Move-In (in Chapter 20)
 
+- **9th grade through fall of junior year** — Draft a four-year course plan that meets college minimums. Step up to honors when you're ready. Take the PSAT for practice, then the PSAT/NMSQT in October of junior year. Plan a full-core senior schedule.
 - **August–September** — Finalize your college list. Start the Common App. Request transcripts. Begin brainstorming your essay.
 - **October** — The FAFSA opens by October 1 — file it. Take or retake the SAT/ACT. Draft essays. Request letters of recommendation. Submit Early Action/Early Decision applications.
 - **November** — Finish supplemental essays. Submit regular-decision applications with early deadlines.
@@ -137,7 +138,7 @@ After this course, students will be able to:
 - Set up a deadline tracker, the required accounts, and a filing system for transcripts, essays, and logins.
 - Complete the sections of the Common App or Coalition App accurately.
 - File the FAFSA (and CSS Profile where required) on time.
-- Follow the month-by-month planner to schedule tasks across senior year.
+- Follow the month-by-month planner to schedule tasks from 9th grade through senior year.
 - Prepare a recommender packet and make a clear, timely request to teachers and counselors.
 - Map a four-year course plan that meets or exceeds the minimum course requirements of the colleges you are considering.
 

@@ -196,7 +196,7 @@ The **grades 9–11 timeline** is the set of tasks, year by year, that builds a 
 | **11th grade** | Take your most challenging schedule so far, since this is the last full year colleges see before you apply. Plan a senior schedule that keeps all five core subjects. | Take the PSAT/NMSQT in October, the National Merit qualifying year. Plan SAT or ACT dates using Chapter 6. | Start a list of colleges to research. Think about which teachers know your work well, for recommendations in Chapter 11. |
 | **Summer before 12th** | Confirm your senior schedule with your counselor. | Take or retake the SAT or ACT if your plan calls for it. | Begin the steps in Chapters 1–5: build your list and get organized. |
 
-Keep a copy of your four-year plan with your other planning files, and update it every spring when you register for classes. When senior year arrives, Chapter 20's month-by-month planner takes over from here.
+Keep a copy of your four-year plan with your other planning files, and update it every spring when you register for classes. Chapter 20's month-by-month planner puts these same steps in one table with everything that follows, through move-in.
 
 ## Key Takeaways
 

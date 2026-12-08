@@ -1620,11 +1620,11 @@ See also: Core Academic Courses, College-Specific Requirements, Four-Year Course
 
 #### Month-by-Month Planner
 
-A planning tool that breaks senior-year tasks into monthly goals so work is spread out instead of piling up at deadlines.
+A planning tool that breaks the admissions process into time-based goals, from yearly tasks in 9th and 10th grade to monthly tasks in senior year, so work is spread out instead of piling up at deadlines.
 
 **Example:** September might focus on finishing the college list and asking recommenders, while October focuses on early applications and the FAFSA.
 
-See also: Senior Year Calendar, Deadline Tracker
+See also: Senior Year Calendar, Deadline Tracker, Grades 9–11 Timeline
 
 #### Move-In Day
 

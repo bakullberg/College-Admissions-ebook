@@ -25,7 +25,7 @@ This textbook opens with a chapter for students in grades 9–11, followed by 20
 17. [Waiting and Managing Anxiety](17-waiting-and-anxiety/index.md) - What happens to an application after submission and healthy ways to get through the wait, from portal checking to limiting comparison, self-care, and support.
 18. [Handling Decisions](18-handling-decisions/index.md) - Responding to acceptances, denials, deferrals, and waitlists, handling Early Decision release and rescinded admission, appealing aid, and seeing rejection as a question of fit.
 19. [Making Your Final Choice](19-making-your-final-choice/index.md) - Comparing offers side by side, using admitted-student days and revisits, committing by May 1 with an enrollment deposit, and declining other offers the right way.
-20. [Getting Ready for Fall](20-getting-ready-for-fall/index.md) - Every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration, and summer melt, closing with the senior-year planner and capstone roadmap.
+20. [Getting Ready for Fall](20-getting-ready-for-fall/index.md) - Every step from deposit to move-in, including housing, orientation, health forms, AP credit, placement, registration, and summer melt, closing with a planner from 9th grade to move-in and the capstone roadmap.
 
 ## How to Use This Textbook
 
