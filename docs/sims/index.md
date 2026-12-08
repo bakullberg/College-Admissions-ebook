@@ -38,6 +38,7 @@ Every sim below is marked **built** (orange dot): implemented and awaiting the a
 ## Chapter 4: Researching and Narrowing Your College List
 
 - [Research Tool Matrix](research-tool-matrix/index.md): A matrix showing which college research tools best answer which questions, from admission chances and cost to campus culture.
+- [College Selection Profile](college-selection-profile/index.md): Pick a college and see how it says it chooses students, from its own Common Data Set: admit rate, test policy, early rounds, and how much each of 18 admission factors matters. Covers 71 colleges, from public flagships to selective privates.
 - [College Outcomes Comparison](college-outcomes-comparison/index.md): Compare retention, four-year, and six-year graduation rates for up to four colleges, and see which gaps are a reason to ask questions.
 - [List Narrowing Funnel](list-narrowing-funnel/index.md): Run Marcus's 18-college long list through three narrowing passes (fit, balance, and picturing yourself there) and watch each cut get logged with its reason.
 

@@ -154,6 +154,34 @@ The sections you'll use most are:
 
 Two cautions apply. Not every college publishes a CDS, and the most recent one may describe the class that entered a year or two ago. Still, it's the best single source for a college's admissions numbers. It's also where you'll find the class-size data Chapter 3 recommended checking.
 
+Item C7 is the most revealing part of Section C. There, each college rates 18 factors, from course rigor and GPA to essays, legacy and demonstrated interest, as Very Important, Important, Considered or Not Considered. Two colleges with similar admit rates can choose students in very different ways. The MicroSim below puts C7 and the rest of Section C on one screen for 71 colleges. Search for a college, then click any factor to see how all 71 rate it.
+
+#### Diagram: College Selection Profile
+
+<iframe src="../../sims/college-selection-profile/main.html" width="100%" height="682px" scrolling="no"></iframe>
+
+<details markdown="1">
+<summary>College Selection Profile</summary>
+Type: microsim
+**sim-id:** college-selection-profile<br/>
+**Library:** p5.js<br/>
+**Status:** Built
+
+Purpose: Show how a real college says it chooses students, straight from its Common Data Set, and let students compare that profile with other colleges.
+
+Bloom Level: Analyze (L4)
+Bloom Verb: interpret, compare
+Learning Objective: Students will interpret a college's Common Data Set admission factors and compare how two or more colleges weigh academic and personal factors.
+
+Data: data.json holds section C of the Common Data Set for 71 colleges (42 public flagships, Arizona State and 28 private colleges): applicants and admits (C1), the 18 factor ratings (C7), test policy (C8A), share submitting scores and middle 50% ranges (C9), and early decision and early action (C21–C22). Sources are listed on the MicroSim's lesson page.
+
+Layout: Three cards (admit rate, SAT/ACT policy, early rounds); four columns sorting the 18 factors into Very Important, Important, Considered and Not Considered, with academic factors edged orange and personal factors edged purple; a "What stands out" summary; and a bar placing the student's score against the college's middle 50% range.
+
+Controls: a search box that filters the college list (matches names and nicknames such as UVA), a college dropdown, an SAT/ACT/No score dropdown, and a score input.
+
+Interaction: Clicking a factor replaces the summary with a bar showing how many of the 71 colleges put that factor in each column, this college outlined, plus the share of publics and privates that rate it Very Important or Important.
+</details>
+
 ### Graduation Rate
 
 A college's **graduation rate** is the percentage of students who start there as first-time, full-time students and finish a bachelor's degree within a set time. The standard federal measure uses **six years**, which is 150% of the normal four. Many colleges also report a four-year rate, which is usually lower. The College Scorecard uses a broader measure: the share of *all* entering students, full-time and part-time, who finish within **eight years**. Its numbers won't match a college's six-year rate, so compare colleges using the same source.
