@@ -223,7 +223,7 @@ When her parents call that night, she tells them she's tired and nervous and hap
 
 ### The Month-by-Month Planner
 
-The **month-by-month planner** turns this whole book into a checklist tied to the senior-year calendar, with each month's tasks and the chapter that explains them. Use it alongside your tracker from Chapter 5. Dates are typical, so always confirm your own colleges' deadlines. To check these steps off as you go, use the interactive [Master Checklist](../../master-checklist.md).
+The **month-by-month planner** turns this whole book into a checklist tied to the senior-year calendar, with each month's tasks and the chapter that explains them. Use it alongside your tracker from Chapter 5. Dates are typical, so always confirm your own colleges' deadlines. To check these steps off as you go, use the interactive [Master Checklist](../../master-checklist.md). The planner starts in the spring of junior year. For the years before that, use the grade-by-grade timeline in [Before Senior Year: Building Your Transcript](../00-before-senior-year/index.md#grades-911-timeline).
 
 | When | What to do | Chapters |
 |------|-----------|----------|

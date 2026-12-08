@@ -8,9 +8,13 @@ quality_score: 98
 
 ## How the Book Is Organized
 
-The book has 20 chapters in five parts, following the order of senior year. Read them in order for the full picture, or jump straight to the chapter you need. Each chapter stands on its own when its topic becomes urgent. Chapter 20 ends with a month-by-month planner that turns the whole book into a checklist tied to the senior-year calendar.
+The book opens with a chapter for students in grades 9–11, then has 20 chapters in five parts that follow the order of senior year. Read them in order for the full picture, or jump straight to the chapter you need. Each chapter stands on its own when its topic becomes urgent. Chapter 20 ends with a month-by-month planner that turns the whole book into a checklist tied to the senior-year calendar.
 
 Written to the student, but just as useful read alongside a parent or counselor.
+
+## Before Senior Year
+
+- **Before Senior Year: Building Your Transcript** — why the grades and courses from 9th grade on carry most of an application, how to plan four years of core courses that meet college minimums, how course sequences and grade trends work, what to do after a bad semester, and a grade-by-grade checklist for grades 9–11. Students project their own Regent Admission Index to see how today's courses and grades set up senior year.
 
 ## Part One: Laying the Groundwork
 
@@ -74,7 +78,7 @@ Chapters 17–20
 
 **Title:** College Admissions Roadmap
 
-**Target Audience:** High school students, mainly rising seniors and seniors, who are applying to four-year colleges in the United States. The book speaks to the student directly, and parents, guardians, and school counselors can use it alongside the student.
+**Target Audience:** High school students who plan to apply to four-year colleges in the United States. Most of the book is for rising seniors and seniors. The opening chapter is for students in grades 9–11, because the transcript colleges read is mostly built before senior year begins. The book speaks to the student directly, and parents, guardians, and school counselors can use it alongside the student.
 
 **Prerequisites:** None. You don't need any prior knowledge of the admissions process, financial aid, or college application platforms. It helps to have your own high school transcript, activity history, and a rough idea of your family's finances on hand.
 
@@ -86,7 +90,7 @@ Applying to college is one of the first big, high-stakes projects a student mana
 
 1. **How admissions works:** holistic review, what colleges weigh, reach/target/safety schools, public vs. private, and Early Decision vs. Early Action vs. Regular Decision.
 2. **Building and organizing a college list:** self-assessment for fit, research tools, narrowing to 8–12 schools, and deadline trackers, accounts, and filing systems.
-3. **Testing and academics:** the test-optional landscape, deciding whether to submit scores, low-cost test prep, superscoring, and senior-year course rigor (AP, IB, dual enrollment).
+3. **Testing and academics:** planning four years of core courses from 9th grade on, the test-optional landscape, deciding whether to submit scores, low-cost test prep, superscoring, and senior-year course rigor (AP, IB, dual enrollment).
 4. **Activities and the resume:** presenting extracurriculars, jobs, and family responsibilities, with depth over breadth.
 5. **Essays:** the Common App personal essay, supplemental "Why us" and short-answer essays, brainstorming, drafting, and revision.
 6. **Recommendations, the application platforms, and interviews:** choosing and supporting recommenders, walking through the Common App / Coalition App, and interview preparation.
@@ -123,6 +127,7 @@ After this course, students will be able to:
 - Describe the differences among Early Decision, Early Action, Restrictive Early Action, and Regular Decision, including whether each is binding.
 - Explain what "test-optional" means in practice and why test scores can still matter.
 - Distinguish grants, scholarships, work-study, and loans, and explain why net price matters more than sticker price.
+- Explain why the courses and grades from 9th through 11th grade carry most of the academic record a college reads in the fall of senior year.
 - Explain why senior-year grades still count after applications are submitted.
 - Summarize what happens to an application after it is submitted.
 
@@ -134,10 +139,12 @@ After this course, students will be able to:
 - File the FAFSA (and CSS Profile where required) on time.
 - Follow the month-by-month planner to schedule tasks across senior year.
 - Prepare a recommender packet and make a clear, timely request to teachers and counselors.
+- Map a four-year course plan that meets or exceeds the minimum course requirements of the colleges you are considering.
 
 ### Analyze
 
 - Sort schools on a list into reach, target, and safety using admission data and your own academic profile.
+- Project an admissions index such as the Regent Admission Index from planned courses and target grades to see which inputs are still movable.
 - Break down an award letter line by line to separate free money from loans and find the true out-of-pocket cost.
 - Compare your test scores with a school's middle-50% range to decide whether submitting them helps or hurts.
 - Examine your activities and experiences to find themes and depth worth highlighting.

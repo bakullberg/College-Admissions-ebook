@@ -143,3 +143,10 @@
 @media print {
   .reading-progress, .reading-progress__label { display: none; }
 }
+
+/* Long display formulas scroll sideways on narrow screens instead of running off the page */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}

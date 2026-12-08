@@ -58,6 +58,8 @@ Many students think of senior year as the year after the record is finished. Jun
 
 This chapter connects this year's classes to what colleges see. You'll start with the kinds of advanced courses on a senior schedule: honors, Advanced Placement, the International Baccalaureate, and dual enrollment, along with how they affect your GPA and can earn college credit. Then you'll look at how senior grades travel to colleges through the mid-year report and the final transcript. The chapter ends with the hardest question, how to build a schedule that shows rigor without burning you out in the year you're also applying to college.
 
+Your senior schedule is the last year of a four-year plan. If you're reading this before senior year, start with [Before Senior Year: Building Your Transcript](../00-before-senior-year/index.md), which shows how to plan all four years so this one is easy to fill.
+
 ## Honors Courses
 
 **Honors courses** are high school classes that cover a subject in more depth, at a faster pace, or with harder assignments than the standard version of the same course. Honors English might read more books and require longer papers. Honors Chemistry might move faster and add more lab work. Each high school designs its own honors courses, so there's no national standard for what "honors" means. That's why colleges read them through your school profile, as Chapter 2 explained.

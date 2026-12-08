@@ -25,5 +25,7 @@
   window.addEventListener('load', function () {
     realign();
     setTimeout(realign, 300);   // one more pass for late layout (iframes sizing themselves)
+    // MathJax typesets formulas after load, which changes their height.
+    if (window.MathJax && MathJax.startup && MathJax.startup.promise) MathJax.startup.promise.then(realign);
   });
 })();

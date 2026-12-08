@@ -1,6 +1,6 @@
 # Concept List
 
-College Admissions Roadmap — 342 concepts for the learning graph. Each number is the ConceptID.
+College Admissions Roadmap — 349 concepts for the learning graph. Each number is the ConceptID.
 
 1. College Admissions Process
 2. Admissions Timeline
@@ -344,3 +344,10 @@ College Admissions Roadmap — 342 concepts for the learning graph. Each number 
 340. Support Network
 341. Long-Term Perspective
 342. Celebrating Milestones
+343. Four-Year Course Plan
+344. Minimum Course Requirements
+345. Course Sequencing
+346. Grade Trend
+347. Academic Recovery
+348. Admissions Index Projection
+349. Grades 9–11 Timeline

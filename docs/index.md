@@ -18,6 +18,7 @@ It's written to you, the student, and it assumes you're starting from zero. Pare
 
 ## Where to Start
 
+- **In 9th, 10th or 11th grade?** Start with [Before Senior Year: Building Your Transcript](chapters/00-before-senior-year/index.md). Most of what colleges read is built before senior year, and that chapter shows you how to plan it.
 - **Want the whole process in one place?** Use the interactive [Master Checklist](master-checklist.md) to check off every step from junior spring to move-in.
 - **Just getting started?** Read [The College Landscape and Application Rounds](chapters/01-college-landscape-and-rounds/index.md) for a map of the whole process, then do the five first steps at the end of [Getting Organized](chapters/05-getting-organized/index.md).
 - **Have a deadline coming up?** Jump straight to the chapter you need. Every chapter stands on its own.
@@ -26,7 +27,7 @@ It's written to you, the student, and it assumes you're starting from zero. Pare
 
 ## What's Inside
 
-- **20 chapters** that follow the order of senior year
+- **An opening chapter for grades 9–11** on building the transcript colleges read, then **20 chapters** that follow the order of senior year
 - **A [Master Checklist](master-checklist.md)** that tracks every step and celebrates with you as you finish
 - **51 interactive MicroSims** that let you try the ideas with your own numbers, like calculating your GPA, plotting your test score against a college's range, or comparing award letters
 - **A 10-question quiz** and **10 annotated references** for every chapter
@@ -35,6 +36,10 @@ It's written to you, the student, and it assumes you're starting from zero. Pare
 - **A running example:** a senior named Emily works through the process in most chapters, and the book ends with a complete application roadmap for one real school, the University of Iowa
 
 ## The Chapters
+
+**Before Senior Year**
+
+- [Before Senior Year: Building Your Transcript](chapters/00-before-senior-year/index.md)
 
 **Laying the Groundwork**
 

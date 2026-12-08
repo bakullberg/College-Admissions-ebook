@@ -142,7 +142,7 @@ The table below summarizes typical requirements. It shows a common pattern, not 
 
 Two details trip students up. First, *years of the same language* is what usually counts. Two years of Spanish and one of French is often treated as two years, not three. Second, many colleges ignore electives when they recalculate your GPA, which you'll see in the next section. A strong grade in a non-core course still matters to your record, but it may not count in the number a college compares.
 
-Core courses also feed directly into some admissions formulas. At the University of Iowa, the number of core courses you complete is one of three inputs to the index that drives first-pass admission, as you'll see later in this chapter. Each additional year of core coursework raises the score.
+Core courses also feed directly into some admissions formulas. At the University of Iowa, the number of core courses you complete is one of three inputs to the index that drives first-pass admission, as you'll see later in this chapter. Each additional year of core coursework raises the score. Because those years are chosen starting in 9th grade, [Before Senior Year: Building Your Transcript](../00-before-senior-year/index.md) shows how to plan them early.
 
 #### Worked Example: Counting Core Years
 
@@ -458,6 +458,8 @@ Casey has a 3.40 GPA, a 24 ACT composite, and will finish 17 years of core cours
 At 259, Casey clears both the resident threshold (245) and the nonresident threshold (255).
 
 Now suppose Casey's ACT were 22 instead. The test term drops to 66 and the RAI becomes 253. That still clears the resident threshold, but it falls just short of the nonresident one. So the same student is a clear admit as an Iowa resident and a borderline case as an out-of-state applicant. This is the residency effect from Chapter 1, made precise. Casey could also raise the score by adding one more year of core coursework, which adds 5 points and brings 253 to 258.
+
+Notice that two of the three inputs, GPA and core courses, were mostly set before Casey's senior year began. Only the test score was still open. [Before Senior Year: Building Your Transcript](../00-before-senior-year/index.md#admissions-index-projection) shows Casey running the same formula as a 9th grader, when every input could still move.
 
 The calculator below runs this formula for any combination of inputs and shows which threshold you clear.
 

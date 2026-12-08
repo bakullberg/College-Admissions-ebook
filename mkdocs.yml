@@ -39,6 +39,10 @@ nav:
 
   - Chapters:
       - List of Chapters: chapters/index.md
+      - "Before Senior Year (Grades 9–11)":
+        - Content: chapters/00-before-senior-year/index.md
+        - Quiz: chapters/00-before-senior-year/quiz.md
+        - Annotated References: chapters/00-before-senior-year/references.md
       - 1. The College Landscape and Application Rounds:
         - Content: chapters/01-college-landscape-and-rounds/index.md
         - Quiz: chapters/01-college-landscape-and-rounds/quiz.md
@@ -271,6 +275,8 @@ extra_css:
 extra_javascript:
   - js/reading-progress.js
   - js/anchor-fix.js
+  - js/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |

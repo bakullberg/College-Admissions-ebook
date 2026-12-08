@@ -21,6 +21,7 @@ Check off each step as you finish it, and Scout walks down the road with you. Fi
 ## How It Works
 
 - **Not every step is for everyone.** If you aren't testing, applying early, or filing a particular form, check **Doesn't apply to me**. It counts as finished, so you can reach 100% on your own path.
+- **Not a junior yet?** The checklist starts in the spring of junior year. For 9th through 11th grade, use the timeline in [Before Senior Year: Building Your Transcript](chapters/00-before-senior-year/index.md#grades-911-timeline).
 - **Starting late is fine.** Mark what you've already done, then press **Show me what's next** to find your first open step.
 - **Stuck on a step?** Each one links to the chapter that explains how to do it.
 - **Your progress stays in this browser.** It isn't sent anywhere, so it won't follow you to another device, and clearing your browser data will erase it.

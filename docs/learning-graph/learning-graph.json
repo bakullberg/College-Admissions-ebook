@@ -108,13 +108,13 @@
       "label": "College Admissions Process",
       "group": "FOUND",
       "shape": "box",
-      "cis": 14783
+      "cis": 14785
     },
     {
       "id": 2,
       "label": "Admissions Timeline",
       "group": "FOUND",
-      "cis": 1465
+      "cis": 1467
     },
     {
       "id": 3,
@@ -144,26 +144,26 @@
       "id": 7,
       "label": "Formula-Based Admissions",
       "group": "FOUND",
-      "cis": 123
+      "cis": 124
     },
     {
       "id": 8,
       "label": "Academic Record",
       "group": "FOUND",
-      "cis": 1112
+      "cis": 1115
     },
     {
       "id": 9,
       "label": "High School Transcript",
       "group": "FOUND",
       "shape": "box",
-      "cis": 6386
+      "cis": 6463
     },
     {
       "id": 10,
       "label": "Grade Point Average",
       "group": "FOUND",
-      "cis": 2459
+      "cis": 2462
     },
     {
       "id": 11,
@@ -181,7 +181,7 @@
       "id": 13,
       "label": "Course Rigor",
       "group": "FOUND",
-      "cis": 1126
+      "cis": 1145
     },
     {
       "id": 14,
@@ -230,13 +230,13 @@
       "label": "Four-Year College",
       "group": "FOUND",
       "shape": "box",
-      "cis": 6297
+      "cis": 6298
     },
     {
       "id": 22,
       "label": "Public University",
       "group": "FOUND",
-      "cis": 128
+      "cis": 129
     },
     {
       "id": 23,
@@ -884,7 +884,7 @@
       "id": 130,
       "label": "Core Academic Courses",
       "group": "ACAD",
-      "cis": 1169
+      "cis": 1221
     },
     {
       "id": 131,
@@ -2159,6 +2159,48 @@
       "label": "Celebrating Milestones",
       "group": "WELL",
       "cis": 1
+    },
+    {
+      "id": 343,
+      "label": "Four-Year Course Plan",
+      "group": "ORG",
+      "cis": 16
+    },
+    {
+      "id": 344,
+      "label": "Minimum Course Requirements",
+      "group": "FOUND",
+      "cis": 17
+    },
+    {
+      "id": 345,
+      "label": "Course Sequencing",
+      "group": "ORG",
+      "cis": 1
+    },
+    {
+      "id": 346,
+      "label": "Grade Trend",
+      "group": "FOUND",
+      "cis": 2
+    },
+    {
+      "id": 347,
+      "label": "Academic Recovery",
+      "group": "FOUND",
+      "cis": 1
+    },
+    {
+      "id": 348,
+      "label": "Admissions Index Projection",
+      "group": "ORG",
+      "cis": 1
+    },
+    {
+      "id": 349,
+      "label": "Grades 9\u201311 Timeline",
+      "group": "ORG",
+      "cis": 2
     }
   ],
   "edges": [
@@ -2711,6 +2753,10 @@
       "to": 2
     },
     {
+      "from": 91,
+      "to": 349
+    },
+    {
       "from": 92,
       "to": 2
     },
@@ -2949,6 +2995,10 @@
     {
       "from": 124,
       "to": 130
+    },
+    {
+      "from": 124,
+      "to": 343
     },
     {
       "from": 125,
@@ -4429,6 +4479,46 @@
     {
       "from": 342,
       "to": 339
+    },
+    {
+      "from": 343,
+      "to": 130
+    },
+    {
+      "from": 343,
+      "to": 13
+    },
+    {
+      "from": 343,
+      "to": 344
+    },
+    {
+      "from": 344,
+      "to": 130
+    },
+    {
+      "from": 345,
+      "to": 343
+    },
+    {
+      "from": 346,
+      "to": 8
+    },
+    {
+      "from": 347,
+      "to": 346
+    },
+    {
+      "from": 348,
+      "to": 7
+    },
+    {
+      "from": 348,
+      "to": 343
+    },
+    {
+      "from": 349,
+      "to": 2
     }
   ]
 }

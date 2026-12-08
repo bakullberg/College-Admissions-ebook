@@ -1,8 +1,10 @@
 # Chapters
 
-This textbook is organized into 20 chapters covering 342 concepts.
+This textbook opens with a chapter for students in grades 9–11, followed by 20 chapters that follow senior year. Together they cover 349 concepts.
 
 ## Chapter Overview
+
+**Start here in grades 9–11:** [Before Senior Year: Building Your Transcript](00-before-senior-year/index.md) - Why the courses and grades from 9th grade on carry most of an application, and how to plan four years of core courses, protect your grade trend, recover from a bad semester, and project an admissions index.
 
 1. [The College Landscape and Application Rounds](01-college-landscape-and-rounds/index.md) - An introduction to the admissions process and timeline, the kinds of four-year colleges, residency and selectivity, and how Early Decision, Early Action, Regular Decision, and rolling admission work.
 2. [How Colleges Evaluate Applicants](02-how-colleges-evaluate/index.md) - How admissions offices read applications, from holistic and formula-based review to transcripts, GPA, rigor, class rank, and institutional priorities, plus the myths that distort how students see the process.
@@ -27,7 +29,7 @@ This textbook is organized into 20 chapters covering 342 concepts.
 
 ## How to Use This Textbook
 
-The chapters follow the order of senior year: understanding how admissions works, building your list, testing, writing and submitting applications, paying for college, and making your decision. Each chapter only builds on concepts introduced in earlier chapters, so reading in order gives the smoothest path. Because every chapter lists its prerequisites, you can also jump straight to the topic that is most urgent for you right now and look back only where needed.
+If you're in 9th, 10th or 11th grade, read the opening chapter first and come back to the rest when senior year is close. The numbered chapters follow the order of senior year: understanding how admissions works, building your list, testing, writing and submitting applications, paying for college, and making your decision. Each chapter only builds on concepts introduced in earlier chapters, so reading in order gives the smoothest path. Because every chapter lists its prerequisites, you can also jump straight to the topic that is most urgent for you right now and look back only where needed.
 
 ---
 
