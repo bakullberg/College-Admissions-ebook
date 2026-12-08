@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "asu",
+  "name": "Arizona State University",
+  "short": "Arizona State",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 69617,
+  "admitted": 61533,
+  "c7": "IIVCNNNNNNNNNCNNNN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": null,
+  "act": null,
+  "satPct": null,
+  "actPct": null,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://uoia.asu.edu/sites/g/files/litvpz1436/files/2026-06/CDS%202025-26%20-%20ASU%20Campus%20Immersion.pdf",
+  "note": "Does not report SAT/ACT ranges.",
+  "aka": "ASU"
+ },
+ {
+  "id": "bates",
+  "name": "Bates College",
+  "short": "Bates",
+  "type": "private",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 10027,
+  "admitted": 1336,
+  "c7": "VVVCVVCVVVICIINCCI",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1410,
+   1490
+  ],
+  "act": [
+   30,
+   33
+  ],
+  "satPct": 15,
+  "actPct": 5,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://www.bates.edu/research/files/2026/03/CDS_2024-2025.pdf",
+  "edApplied": 1128,
+  "edAdmitted": 306
+ },
+ {
+  "id": "baylor",
+  "name": "Baylor University",
+  "short": "Baylor",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 44924,
+  "admitted": 23459,
+  "c7": "ICVVICNCCCCCCCCCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1190,
+   1370
+  ],
+  "act": [
+   26,
+   32
+  ],
+  "satPct": 47,
+  "actPct": 22,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1L4kAo0MtVhjv-tTEdbk-F0SRQO_1YDtQ/view",
+  "edApplied": 566,
+  "edAdmitted": 453
+ },
+ {
+  "id": "bu",
+  "name": "Boston University",
+  "short": "Boston U.",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 76776,
+  "admitted": 9853,
+  "c7": "VIVCIININICNCCNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1420,
+   1510
+  ],
+  "act": [
+   33,
+   34
+  ],
+  "satPct": 36,
+  "actPct": 10,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/11De6r5lUmXyWRb5FmxJfDJt796AzzJdR/view",
+  "edApplied": 6907,
+  "edAdmitted": 2165
+ },
+ {
+  "id": "cmu",
+  "name": "Carnegie Mellon University",
+  "short": "Carnegie Mellon",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 34867,
+  "admitted": 3859,
+  "c7": "VVVCIINVIVINCNNVCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2025",
+  "sat": [
+   1500,
+   1560
+  ],
+  "act": [
+   34,
+   36
+  ],
+  "satPct": 66,
+  "actPct": 18,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1A3g6hLmXfyZxloxdJySC9TCvXhbC4-iY/view",
+  "edApplied": 2680,
+  "edAdmitted": 553,
+  "aka": "CMU"
+ },
+ {
+  "id": "cwru",
+  "name": "Case Western Reserve University",
+  "short": "Case Western",
+  "type": "private",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 37082,
+  "admitted": 14010,
+  "c7": "VVVCIIIVIICCNNNICC",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1450,
+   1530
+  ],
+  "act": [
+   32,
+   35
+  ],
+  "satPct": 46,
+  "actPct": 23,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://case.edu/ir/sites/default/files/2025-01/CWRU%202024%20-%2025%20CDS.pdf",
+  "aka": "CWRU"
+ },
+ {
+  "id": "cornell",
+  "name": "Cornell University",
+  "short": "Cornell",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 72523,
+  "admitted": 6077,
+  "c7": "VIICVVCVVVCCCCNCCN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1490,
+   1550
+  ],
+  "act": [
+   33,
+   35
+  ],
+  "satPct": 43,
+  "actPct": 13,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1Z99BG8TGm86lFcTeRxtmtRWzdd0Jtp-k/view",
+  "edApplied": 10057,
+  "edAdmitted": 1889
+ },
+ {
+  "id": "duke",
+  "name": "Duke University",
+  "short": "Duke",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 55541,
+  "admitted": 2910,
+  "c7": "VIVCIVCVVVCCCCNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1510,
+   1570
+  ],
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 48,
+  "actPct": 27,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf"
+ },
+ {
+  "id": "elon",
+  "name": "Elon University",
+  "short": "Elon",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 18557,
+  "admitted": 11740,
+  "c7": "VCVNVV-IICCICCNVVV",
+  "tests": "Required for some",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1190,
+   1340
+  ],
+  "act": [
+   25,
+   31
+  ],
+  "satPct": 23,
+  "actPct": 17,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1tXNBb-kJS_6-VKKC3MJj4L5eWsV-5FiI/view",
+  "edApplied": 353,
+  "edAdmitted": 304,
+  "note": "Left the interview row blank."
+ },
+ {
+  "id": "emory",
+  "name": "Emory University",
+  "short": "Emory",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 37561,
+  "admitted": 3869,
+  "c7": "VCVVIICVVVCCCCNICN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1480,
+   1540
+  ],
+  "act": [
+   33,
+   35
+  ],
+  "satPct": 47,
+  "actPct": 21,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/18vk9u4OICQYGJk5vmBZ7eXOaKl8e0vBO/view",
+  "edApplied": 4728,
+  "edAdmitted": 1049
+ },
+ {
+  "id": "georgetown",
+  "name": "Georgetown University",
+  "short": "Georgetown",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 26822,
+  "admitted": 3618,
+  "c7": "VVVVVVIIVVCCCCNCCN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1405,
+   1530
+  ],
+  "act": [
+   32,
+   35
+  ],
+  "satPct": 78,
+  "actPct": 32,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": true,
+  "source": "https://drive.google.com/file/d/11rLVOtWb1HM1ws5lBlWN-UUBeLY32I5m/view"
+ },
+ {
+  "id": "grinnell",
+  "name": "Grinnell College",
+  "short": "Grinnell",
+  "type": "private",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 9758,
+  "admitted": 1416,
+  "c7": "VVIIIVCIICCCCCNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1430,
+   1520
+  ],
+  "act": [
+   31,
+   34
+  ],
+  "satPct": 29,
+  "actPct": 21,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1VYF-nDPRFsRgSqcCKysq67uwp_LXeliM/view",
+  "edApplied": 828,
+  "edAdmitted": 283
+ },
+ {
+  "id": "howard",
+  "name": "Howard University",
+  "short": "Howard",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 37270,
+  "admitted": 15724,
+  "c7": "VCVVCCNCCICCNNNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1050,
+   1270
+  ],
+  "act": [
+   20,
+   26
+  ],
+  "satPct": 47,
+  "actPct": 15,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/10ivfnBQD2MHZsHAQgHQvJ0uhzh_3bUqD/view",
+  "edApplied": 430,
+  "edAdmitted": 363
+ },
+ {
+  "id": "indiana",
+  "name": "Indiana University Bloomington",
+  "short": "Indiana",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 74077,
+  "admitted": 56218,
+  "c7": "VVVIICCCCCCNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1200,
+   1410
+  ],
+  "act": [
+   28,
+   33
+  ],
+  "satPct": 43,
+  "actPct": 15,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1ILDKosJ6h7snVrV67FAtAXsvL-dcBchY/view"
+ },
+ {
+  "id": "jhu",
+  "name": "Johns Hopkins University",
+  "short": "Johns Hopkins",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 50259,
+  "admitted": 3072,
+  "c7": "VVVVVVNIIICNCNNIIN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1530,
+   1565
+  ],
+  "act": [
+   35,
+   35
+  ],
+  "satPct": 57,
+  "actPct": 20,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1rWkMU5FE2q_xa9E-qwRJ8TYrcX2ksONJ/view",
+  "edApplied": 7639,
+  "edAdmitted": 835,
+  "aka": "JHU Hopkins"
+ },
+ {
+  "id": "lsu",
+  "name": "Louisiana State University",
+  "short": "LSU",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 47065,
+  "admitted": 34513,
+  "c7": "VIVVCVCCICCCNNNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1180,
+   1320
+  ],
+  "act": [
+   24,
+   30
+  ],
+  "satPct": 7,
+  "actPct": 40,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1vm2CTnfT6nWGbe0MzlbTN1oN2hYo5leg/view",
+  "aka": "Louisiana"
+ },
+ {
+  "id": "mit",
+  "name": "Massachusetts Institute of Technology",
+  "short": "MIT",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 29281,
+  "admitted": 1334,
+  "c7": "ICIIIIIIIVCNCNNCCN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1520,
+   1570
+  ],
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 83,
+  "actPct": 31,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://ir.mit.edu/projects/2025-26-common-data-set/",
+  "aka": "Massachusetts"
+ },
+ {
+  "id": "middlebury",
+  "name": "Middlebury College",
+  "short": "Middlebury",
+  "type": "private",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 11831,
+  "admitted": 1511,
+  "c7": "VVVIIINVVVCCCNNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1460,
+   1530
+  ],
+  "act": [
+   33,
+   35
+  ],
+  "satPct": 33,
+  "actPct": 16,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1cNdP7Yy0OlbuMx-WRfUIKcUbWvHs2tw4/view",
+  "edApplied": 1179,
+  "edAdmitted": 460,
+  "note": "Admits counted for September entry only."
+ },
+ {
+  "id": "nyu",
+  "name": "New York University",
+  "short": "NYU",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 114125,
+  "admitted": 10340,
+  "c7": "VNVIVVNCCVCNCNNCCC",
+  "tests": "Recommended",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1480,
+   1550
+  ],
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 27,
+  "actPct": 10,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1WJPihuZGmQl3RFB9V3lFvV-3gI4CB-4L/view",
+  "aka": "New York"
+ },
+ {
+  "id": "northeastern",
+  "name": "Northeastern University",
+  "short": "Northeastern",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 105256,
+  "admitted": 5920,
+  "c7": "VCVVCVNIIICNCNNIIC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1440,
+   1510
+  ],
+  "act": [
+   33,
+   34
+  ],
+  "satPct": 22,
+  "actPct": 6,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1Ays6Xci__UIGlRjwNyzlgDcDHOLXiRpD/view",
+  "edApplied": 5404,
+  "edAdmitted": 1910
+ },
+ {
+  "id": "northwestern",
+  "name": "Northwestern University",
+  "short": "Northwestern",
+  "type": "private",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 49474,
+  "admitted": 3806,
+  "c7": "VVVCVVCVVVCCCNNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1510,
+   1560
+  ],
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 46,
+  "actPct": 23,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://www.enrollment.northwestern.edu/data/2024-2025.pdf",
+  "edApplied": 5154,
+  "edAdmitted": 1186
+ },
+ {
+  "id": "ohiostate",
+  "name": "Ohio State University",
+  "short": "Ohio State",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 81392,
+  "admitted": 40047,
+  "c7": "VVVVIINIICINCCNIIN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1300,
+   1440
+  ],
+  "act": [
+   27,
+   32
+  ],
+  "satPct": 25,
+  "actPct": 42,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://irp.osu.edu/sites/default/files/documents/2026/03/CDS-2025-2026-OSU-Columbus-Campus.pdf",
+  "aka": "OSU"
+ },
+ {
+  "id": "pennstate",
+  "name": "Penn State University Park",
+  "short": "Penn State",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 106547,
+  "admitted": 58952,
+  "c7": "INVCNNNNCNNNCCNNNN",
+  "tests": "Optional",
+  "policyYear": null,
+  "sat": [
+   1280,
+   1410
+  ],
+  "act": [
+   28,
+   32
+  ],
+  "satPct": 29,
+  "actPct": 5,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1-DJDE9bUKSENJY1Y6IskPu3keBjFC3Az/view",
+  "aka": "PSU"
+ },
+ {
+  "id": "pomona",
+  "name": "Pomona College",
+  "short": "Pomona",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 12470,
+  "admitted": 890,
+  "c7": "VVVCVVNVVVCNCNNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1490,
+   1550
+  ],
+  "act": [
+   32,
+   34
+  ],
+  "satPct": 37,
+  "actPct": 12,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1s_kyLj8lRm4xB8Giy5UttjfA0pC8RpfJ/view",
+  "edApplied": 1656,
+  "edAdmitted": 227
+ },
+ {
+  "id": "rice",
+  "name": "Rice University",
+  "short": "Rice",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 36791,
+  "admitted": 2948,
+  "c7": "VVVVVVCVVVCCCCNCCC",
+  "tests": "Recommended",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1510,
+   1560
+  ],
+  "act": [
+   34,
+   36
+  ],
+  "satPct": 59,
+  "actPct": 24,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1cRMJi1p6esuIGmB5H00XAYa4dxFQ9msh/view",
+  "edApplied": 5748,
+  "edAdmitted": 647
+ },
+ {
+  "id": "stanford",
+  "name": "Stanford University",
+  "short": "Stanford",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 60646,
+  "admitted": 2302,
+  "c7": "VVVVVVCVVVCCCNNCCN",
+  "tests": "Required",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1520,
+   1570
+  ],
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 56,
+  "actPct": 21,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": true,
+  "source": "https://drive.google.com/file/d/12VuziQ96b6jO_TWPIJWJkYQdzCWMi-AU/view"
+ },
+ {
+  "id": "tufts",
+  "name": "Tufts University",
+  "short": "Tufts",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 33395,
+  "admitted": 3612,
+  "c7": "VVVCVVCIIVCCCNNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1460,
+   1520
+  ],
+  "act": [
+   33,
+   35
+  ],
+  "satPct": 42,
+  "actPct": 16,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/17iHmNh2lqcn4JV3-7mybOaIFEe9r29NW/view",
+  "edApplied": 3344,
+  "edAdmitted": 1071
+ },
+ {
+  "id": "buffalo",
+  "name": "University at Buffalo (SUNY)",
+  "short": "Buffalo",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 45637,
+  "admitted": 36780,
+  "c7": "VIVVCINCCCCNCNNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": null,
+  "act": [
+   27,
+   31
+  ],
+  "satPct": 27,
+  "actPct": 2,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1N8beRBHjAffcRlWMHyiYv5Zd5-IRyrcc/view",
+  "note": "Reports SAT section ranges (Reading 610–690, Math 610–700) but no composite.",
+  "aka": "SUNY New York"
+ },
+ {
+  "id": "alabama",
+  "name": "University of Alabama",
+  "short": "Alabama",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 61994,
+  "admitted": 44124,
+  "c7": "VCVVCCCICCCCCCNICN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1100,
+   1360
+  ],
+  "act": [
+   22,
+   31
+  ],
+  "satPct": 19,
+  "actPct": 53,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1t0KgpXq-ii1YiwpIgPctgK3aY8D3tSDs/view"
+ },
+ {
+  "id": "alaska",
+  "name": "University of Alaska Fairbanks",
+  "short": "Alaska Fairbanks",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 5836,
+  "admitted": 3749,
+  "c7": "NNVCNNNNNNNNNNNNNN",
+  "tests": "Not considered",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1050,
+   1280
+  ],
+  "act": [
+   17,
+   28
+  ],
+  "satPct": 11,
+  "actPct": 7,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://www.uaf.edu/pair/pair_reports/common-data-set/UAF_Common_data_Set_2025_2026.pdf",
+  "note": "Says it does not use SAT/ACT scores in admission decisions."
+ },
+ {
+  "id": "arizona",
+  "name": "University of Arizona",
+  "short": "Arizona",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 56376,
+  "admitted": 47080,
+  "c7": "VCVCCNNIIINNNNNCCI",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1090,
+   1320
+  ],
+  "act": [
+   20,
+   28
+  ],
+  "satPct": 12,
+  "actPct": 23,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/12daJfQnjQUlll79DA4qWEPNY1VkIEcOv/view",
+  "aka": "UA"
+ },
+ {
+  "id": "arkansas",
+  "name": "University of Arkansas",
+  "short": "Arkansas",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 32928,
+  "admitted": 24326,
+  "c7": "CCVCCCNCCCCCCCNCCN",
+  "tests": "Required for some",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1020,
+   1210
+  ],
+  "act": [
+   21,
+   28
+  ],
+  "satPct": 31,
+  "actPct": 72,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1QhhrLihe7DQYMYWv5vsWDGqoEE9YwLCX/view"
+ },
+ {
+  "id": "berkeley",
+  "name": "University of California, Berkeley",
+  "short": "UC Berkeley",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 126864,
+  "admitted": 14524,
+  "c7": "VNVCVCNICICNNCNIIN",
+  "tests": "Not considered",
+  "policyYear": null,
+  "sat": null,
+  "act": null,
+  "satPct": null,
+  "actPct": null,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1LZu57OTR2PqQf8-Zk7Rbl8IFDZ6MxStT/view",
+  "note": "Does not use SAT/ACT scores in admission decisions.",
+  "aka": "Cal UCB"
+ },
+ {
+  "id": "colorado",
+  "name": "University of Colorado Boulder",
+  "short": "Colorado",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 69250,
+  "admitted": 52539,
+  "c7": "VCVCIINIIICNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1180,
+   1390
+  ],
+  "act": [
+   27,
+   33
+  ],
+  "satPct": 25,
+  "actPct": 7,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1mt1VGZ8MZpVBVXvruAjglcNTHmOvz5bA/view",
+  "aka": "CU Boulder"
+ },
+ {
+  "id": "uconn",
+  "name": "University of Connecticut",
+  "short": "UConn",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 59553,
+  "admitted": 32369,
+  "c7": "CCCCCCNCCCCNCCNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1260,
+   1420
+  ],
+  "act": [
+   29,
+   32
+  ],
+  "satPct": 35,
+  "actPct": 4,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/12fRaRw4-80_Ib-RHjCTvRvRQjyGaW_iv/view",
+  "edApplied": 1442,
+  "edAdmitted": 672,
+  "aka": "Connecticut"
+ },
+ {
+  "id": "delaware",
+  "name": "University of Delaware",
+  "short": "Delaware",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 39741,
+  "admitted": 27516,
+  "c7": "VCVCIICIIICNCVNIIC",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1220,
+   1370
+  ],
+  "act": [
+   28,
+   32
+  ],
+  "satPct": 19,
+  "actPct": 3,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1oiwhsiGKFpTRnaOBdnbVvK8Q9Z6FmmC4/view"
+ },
+ {
+  "id": "florida",
+  "name": "University of Florida",
+  "short": "Florida",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 90523,
+  "admitted": 18403,
+  "c7": "VNVIINNVVICNCCNIIN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1330,
+   1490
+  ],
+  "act": [
+   29,
+   33
+  ],
+  "satPct": 78,
+  "actPct": 39,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1R0BO1tvpE__YXPxD9cUsM77ZHGEcISF3/view",
+  "note": "Early decision is new for the Fall 2027 class, so no early decision counts yet.",
+  "aka": "UF"
+ },
+ {
+  "id": "georgia",
+  "name": "University of Georgia",
+  "short": "Georgia",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 42436,
+  "admitted": 16092,
+  "c7": "VNVICCNCCCCNNNNCCN",
+  "tests": "Required",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1220,
+   1400
+  ],
+  "act": [
+   26,
+   32
+  ],
+  "satPct": 70,
+  "actPct": 46,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://oir.uga.edu/wp-content/uploads/UGA_CDS_2024-2025.pdf",
+  "aka": "UGA"
+ },
+ {
+  "id": "hawaii",
+  "name": "University of Hawaii at Manoa",
+  "short": "Hawaii",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 16722,
+  "admitted": 14481,
+  "c7": "VCVCCCNCCNNNCINNNN",
+  "tests": "Recommended",
+  "policyYear": "Fall 2026",
+  "sat": null,
+  "act": null,
+  "satPct": null,
+  "actPct": null,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://manoa.hawaii.edu/miro/wp-content/uploads/2025/07/Common_Data_Set_2024-2025.pdf",
+  "note": "Does not report SAT/ACT ranges."
+ },
+ {
+  "id": "idaho",
+  "name": "University of Idaho",
+  "short": "Idaho",
+  "type": "public",
+  "cds": "2023-24",
+  "cls": "Fall 2023",
+  "applied": 12222,
+  "admitted": 9666,
+  "c7": "NNVVNNNNNNNNNNNNNN",
+  "tests": "Recommended",
+  "policyYear": "Fall 2025",
+  "sat": [
+   950,
+   1200
+  ],
+  "act": [
+   20,
+   29
+  ],
+  "satPct": 64,
+  "actPct": 6,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://content-hub.uidaho.edu/api/public/content/bf62e21cc0114b06bed65dc2a5e6c633",
+  "note": "Newest Common Data Set found is 2023-24."
+ },
+ {
+  "id": "illinois",
+  "name": "University of Illinois Urbana-Champaign",
+  "short": "Illinois",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 83045,
+  "admitted": 30384,
+  "c7": "VNVCINNVVVVNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1390,
+   1520
+  ],
+  "act": [
+   31,
+   34
+  ],
+  "satPct": 43,
+  "actPct": 14,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1pWDFBFcdDBzWiVnAWDbyhBwu9BNvdL16/view",
+  "aka": "UIUC"
+ },
+ {
+  "id": "iowa",
+  "name": "University of Iowa",
+  "short": "Iowa",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 31454,
+  "admitted": 25131,
+  "c7": "VCVVNCNNCCNNNCNNNN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1130,
+   1320
+  ],
+  "act": [
+   21,
+   28
+  ],
+  "satPct": 22,
+  "actPct": 60,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-04/CDS_2526.pdf",
+  "note": "Rolling admission.",
+  "rolling": true
+ },
+ {
+  "id": "kansas",
+  "name": "University of Kansas",
+  "short": "Kansas",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 22187,
+  "admitted": 20541,
+  "c7": "NNVCNNNNNNNNNNNNNN",
+  "tests": "Optional",
+  "policyYear": null,
+  "sat": [
+   1080,
+   1280
+  ],
+  "act": [
+   20,
+   28
+  ],
+  "satPct": 7,
+  "actPct": 51,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1PGRwjXhyA0xbMNSyen_9V7Ka6n0hSQss/view",
+  "note": "Admits students who meet published assured-admission standards."
+ },
+ {
+  "id": "kentucky",
+  "name": "University of Kentucky",
+  "short": "Kentucky",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 33387,
+  "admitted": 31222,
+  "c7": "VCVCVCCCCCCNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1058,
+   1270
+  ],
+  "act": [
+   21,
+   28
+  ],
+  "satPct": 9,
+  "actPct": 48,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1wGccxv-uDX1CXEFs_lz9KhkZVjnKF5DI/view",
+  "aka": "UK"
+ },
+ {
+  "id": "maine",
+  "name": "University of Maine",
+  "short": "Maine",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 13828,
+  "admitted": 13223,
+  "c7": "VVVNIICCCCNNNNNCCN",
+  "tests": "Not considered",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1060,
+   1300
+  ],
+  "act": [
+   23,
+   30
+  ],
+  "satPct": 15,
+  "actPct": 2,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1pFgsdAYe8HsccBnFtU0Qxr008PpGu__U/view"
+ },
+ {
+  "id": "maryland",
+  "name": "University of Maryland, College Park",
+  "short": "Maryland",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 67101,
+  "admitted": 30218,
+  "c7": "VCICIINIIICNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1410,
+   1520
+  ],
+  "act": [
+   32,
+   35
+  ],
+  "satPct": 37,
+  "actPct": 7,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1AOUkEw7j3s3D-RceH5OjfqlHoi4RNxgf/view",
+  "aka": "UMD"
+ },
+ {
+  "id": "umass",
+  "name": "University of Massachusetts Amherst",
+  "short": "UMass Amherst",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 53117,
+  "admitted": 31813,
+  "c7": "VIVCIINIIICNNNNCIN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1330,
+   1480
+  ],
+  "act": [
+   30,
+   34
+  ],
+  "satPct": 25,
+  "actPct": 0,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1fBABlYM3cnECFTtYNXPApojRtfVNVKeC/view",
+  "aka": "Massachusetts"
+ },
+ {
+  "id": "michigan",
+  "name": "University of Michigan",
+  "short": "Michigan",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 109112,
+  "admitted": 17915,
+  "c7": "VNVIIINCCIINCCNCCC",
+  "tests": "Recommended",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1370,
+   1530
+  ],
+  "act": [
+   32,
+   34
+  ],
+  "satPct": 55,
+  "actPct": 18,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://obp.umich.edu/wp-content/uploads/pubdata/cds/cds_2025-26_umaa.pdf",
+  "aka": "UMich"
+ },
+ {
+  "id": "minnesota",
+  "name": "University of Minnesota Twin Cities",
+  "short": "Minnesota",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 43929,
+  "admitted": 34648,
+  "c7": "VVVCCCNCCCCNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1310,
+   1460
+  ],
+  "act": [
+   26,
+   32
+  ],
+  "satPct": 7,
+  "actPct": 34,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1yqmoAwyz7FyE_aTVi2t3Xv5ShNAdhrHq/view",
+  "aka": "UMN"
+ },
+ {
+  "id": "olemiss",
+  "name": "University of Mississippi",
+  "short": "Ole Miss",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 37621,
+  "admitted": 36635,
+  "c7": "CCIINNNNNNNNNNNNNN",
+  "tests": "Required for some",
+  "policyYear": "Fall 2027",
+  "sat": [
+   990,
+   1175
+  ],
+  "act": [
+   21,
+   29
+  ],
+  "satPct": 27,
+  "actPct": 61,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/19g66RD0gO-RBGxslyLlkT36HOVjkzO-a/view",
+  "aka": "Ole Miss Mississippi"
+ },
+ {
+  "id": "nebraska",
+  "name": "University of Nebraska-Lincoln",
+  "short": "Nebraska",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 18648,
+  "admitted": 16372,
+  "c7": "IIIINNNNNNNNNNNNNN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1070,
+   1310
+  ],
+  "act": [
+   21,
+   28
+  ],
+  "satPct": 7,
+  "actPct": 81,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1GfzFVKIZpNJsxz7AwcHsh3cJTj3JuNa9/view"
+ },
+ {
+  "id": "unh",
+  "name": "University of New Hampshire",
+  "short": "New Hampshire",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 21567,
+  "admitted": 19224,
+  "c7": "VCVCCINCCCCNNNNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1120,
+   1310
+  ],
+  "act": [
+   26,
+   30
+  ],
+  "satPct": 19,
+  "actPct": 1,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1dO-DvKE30COSQnZP-HXIWC9C9OylmKU9/view",
+  "aka": "UNH"
+ },
+ {
+  "id": "unc",
+  "name": "University of North Carolina at Chapel Hill",
+  "short": "UNC",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 66535,
+  "admitted": 10209,
+  "c7": "VIICIINIIICCNINIIN",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1400,
+   1530
+  ],
+  "act": [
+   28,
+   34
+  ],
+  "satPct": 28,
+  "actPct": 41,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1Qgrv6eXLxN4sAnQHndYVNPgWshzBT22S/view",
+  "aka": "North Carolina"
+ },
+ {
+  "id": "notredame",
+  "name": "University of Notre Dame",
+  "short": "Notre Dame",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 35401,
+  "admitted": 3320,
+  "c7": "VVVIVV-VVVICCCIVC-",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1460,
+   1540
+  ],
+  "act": [
+   33,
+   35
+  ],
+  "satPct": null,
+  "actPct": null,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": true,
+  "source": "https://drive.google.com/file/d/1GvnwSkeoC9RIZybd40yBsUoV5BOq9G4M/view",
+  "note": "Left the interview and demonstrated-interest rows blank.",
+  "aka": "ND"
+ },
+ {
+  "id": "oklahoma",
+  "name": "University of Oklahoma",
+  "short": "Oklahoma",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 29195,
+  "admitted": 22660,
+  "c7": "VIVVIICCCCCCCCNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1160,
+   1310
+  ],
+  "act": [
+   23,
+   28
+  ],
+  "satPct": 22,
+  "actPct": 43,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1mnABHwgwOGQT1jwoUzcjkKsD_yoK_Eoj/view",
+  "aka": "OU"
+ },
+ {
+  "id": "oregon",
+  "name": "University of Oregon",
+  "short": "Oregon",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 41368,
+  "admitted": 36148,
+  "c7": "VCVCICNCCCCNCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1050,
+   1320
+  ],
+  "act": [
+   22,
+   29
+  ],
+  "satPct": 11,
+  "actPct": 4,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1RAZqWOSQOif0-M_p6ovintpJXl9k9uw7/view"
+ },
+ {
+  "id": "penn",
+  "name": "University of Pennsylvania",
+  "short": "Penn",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 72544,
+  "admitted": 3570,
+  "c7": "VIVCVVNIIVCCCCNIIN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": null,
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 52,
+  "actPct": 18,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1JEQNh3CQ4AmO1WfyXyhA203deRFOq-44/view",
+  "edApplied": 9503,
+  "edAdmitted": 1266,
+  "note": "Reports SAT section ranges (Reading 740–770, Math 770–800) but no composite."
+ },
+ {
+  "id": "uri",
+  "name": "University of Rhode Island",
+  "short": "Rhode Island",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 28021,
+  "admitted": 20892,
+  "c7": "VCVCVVNICCCNCCNIIC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1090,
+   1310
+  ],
+  "act": [
+   24.5,
+   31
+  ],
+  "satPct": 23,
+  "actPct": 1,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1MYyA59t5g2Kkgn0rBiCXlIKdkuP8ZqGp/view",
+  "edApplied": 202,
+  "edAdmitted": 150,
+  "aka": "URI"
+ },
+ {
+  "id": "southcarolina",
+  "name": "University of South Carolina",
+  "short": "South Carolina",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 59630,
+  "admitted": 33695,
+  "c7": "IIVICCNCCNNNNCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1200,
+   1360
+  ],
+  "act": [
+   26,
+   32
+  ],
+  "satPct": 32,
+  "actPct": 15,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1FXetE4kW2LeU9lZvH9k_VaesiSmq21Vf/view"
+ },
+ {
+  "id": "usc",
+  "name": "University of Southern California",
+  "short": "USC",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 83488,
+  "admitted": 9345,
+  "c7": "VNVCVVNIIVCCNNNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1470,
+   1540
+  ],
+  "act": [
+   32,
+   35
+  ],
+  "satPct": 33,
+  "actPct": 12,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1-lpIZ_Xyre-mDvpL-WCzSTeSQYcEVvCs/view",
+  "aka": "Southern California"
+ },
+ {
+  "id": "tennessee",
+  "name": "University of Tennessee, Knoxville",
+  "short": "Tennessee",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 53841,
+  "admitted": 23464,
+  "c7": "VCVVVCNIIINNNVNIIN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1280,
+   1380
+  ],
+  "act": [
+   26,
+   31
+  ],
+  "satPct": 25,
+  "actPct": 80,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1RHUyLRrWXNHADc16KODBiXNFBj-yhLao/view",
+  "aka": "UTK"
+ },
+ {
+  "id": "texas",
+  "name": "University of Texas at Austin",
+  "short": "UT Austin",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 90690,
+  "admitted": 20154,
+  "c7": "CCCCCCNCCCCNCCNCCN",
+  "tests": "Required",
+  "policyYear": "Fall 2027",
+  "sat": null,
+  "act": null,
+  "satPct": null,
+  "actPct": null,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1l-SZnhbvpx2t-iszOUVvLbMV1EQMm7VP/view",
+  "note": "Left the SAT/ACT score table blank.",
+  "aka": "UT Texas"
+ },
+ {
+  "id": "utah",
+  "name": "University of Utah",
+  "short": "Utah",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 30036,
+  "admitted": 27076,
+  "c7": "VNVCCCNCCCCNNCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1120,
+   1320
+  ],
+  "act": [
+   22,
+   29
+  ],
+  "satPct": 14,
+  "actPct": 36,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/13xUwt8sD1qBBM__oYXC-elmAfiDGnP_l/view"
+ },
+ {
+  "id": "vermont",
+  "name": "University of Vermont",
+  "short": "Vermont",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 25434,
+  "admitted": 18576,
+  "c7": "VCVCIINIIIINIINIIC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1300,
+   1430
+  ],
+  "act": [
+   29,
+   33
+  ],
+  "satPct": 32,
+  "actPct": 8,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/10_Ju59_rrzybdelcNukc2UcwBq_ijNOj/view",
+  "edApplied": 396,
+  "edAdmitted": 363
+ },
+ {
+  "id": "virginia",
+  "name": "University of Virginia",
+  "short": "Virginia",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 58951,
+  "admitted": 9909,
+  "c7": "VVVCIINIIVCNCVNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1410,
+   1520
+  ],
+  "act": [
+   32,
+   35
+  ],
+  "satPct": 46,
+  "actPct": 14,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1_YeCKoq6qh9clB_COd1PsB7YmTQPhmFG/view",
+  "edApplied": 4461,
+  "edAdmitted": 1245,
+  "aka": "UVA"
+ },
+ {
+  "id": "washington",
+  "name": "University of Washington",
+  "short": "Washington",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 72933,
+  "admitted": 30446,
+  "c7": "VNVNVNNIICINNVNIIN",
+  "tests": "Not considered",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1320,
+   1502
+  ],
+  "act": [
+   30,
+   34
+  ],
+  "satPct": 19,
+  "actPct": 5,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1k3luPVmBKG53tE9Wav8N_zVyD9CBQbgM/view",
+  "note": "Says it does not use SAT/ACT scores in admission decisions.",
+  "aka": "UW"
+ },
+ {
+  "id": "wisconsin",
+  "name": "University of Wisconsin-Madison",
+  "short": "Wisconsin",
+  "type": "public",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 73912,
+  "admitted": 30167,
+  "c7": "VCVCIINICICNCINCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1400,
+   1490
+  ],
+  "act": [
+   29,
+   33
+  ],
+  "satPct": 12,
+  "actPct": 29,
+  "ed": false,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1M9pqDyoNRLxxnF761OWiGmajDMxilfqd/view",
+  "aka": "UW"
+ },
+ {
+  "id": "vanderbilt",
+  "name": "Vanderbilt University",
+  "short": "Vanderbilt",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 48196,
+  "admitted": 2593,
+  "c7": "VVVIVICVIVCCCCNCCN",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1510,
+   1560
+  ],
+  "act": [
+   34,
+   35
+  ],
+  "satPct": 24,
+  "actPct": 28,
+  "ed": true,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://docs.google.com/spreadsheets/d/1jOwpBvTKC7OYdndGcNKtbSGg5G6HI-PS/view",
+  "edApplied": 6202,
+  "edAdmitted": 874
+ },
+ {
+  "id": "wakeforest",
+  "name": "Wake Forest University",
+  "short": "Wake Forest",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 19600,
+  "admitted": 4068,
+  "c7": "VVVCVIIIIVCCCCCCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1420,
+   1490
+  ],
+  "act": [
+   32,
+   34
+  ],
+  "satPct": 24,
+  "actPct": 22,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/15gRadMHz1OM5p7h6JL-w5fNBhfzvfy8z/view",
+  "aka": "WFU"
+ },
+ {
+  "id": "washu",
+  "name": "Washington University in St. Louis",
+  "short": "WashU",
+  "type": "private",
+  "cds": "2025-26",
+  "cls": "Fall 2025",
+  "applied": 33283,
+  "admitted": 3968,
+  "c7": "VVVVVV-IVVICCCNCCC",
+  "tests": "Optional",
+  "policyYear": "Fall 2027",
+  "sat": [
+   1500,
+   1550
+  ],
+  "act": [
+   33,
+   35
+  ],
+  "satPct": 32,
+  "actPct": 29,
+  "ed": true,
+  "ea": true,
+  "eaRestrictive": false,
+  "source": "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf",
+  "edApplied": 4934,
+  "edAdmitted": 1333,
+  "note": "Left the interview row blank.",
+  "aka": "WUSTL"
+ },
+ {
+  "id": "wvu",
+  "name": "West Virginia University",
+  "short": "West Virginia",
+  "type": "public",
+  "cds": "2024-25",
+  "cls": "Fall 2024",
+  "applied": 20148,
+  "admitted": 17155,
+  "c7": "NNVCNNNNNNNNNNNNNN",
+  "tests": "Optional",
+  "policyYear": "Fall 2026",
+  "sat": [
+   1010,
+   1210
+  ],
+  "act": [
+   20,
+   26
+  ],
+  "satPct": 56,
+  "actPct": 23,
+  "ed": false,
+  "ea": false,
+  "eaRestrictive": false,
+  "source": "https://drive.google.com/file/d/1HJqpIcCSMUMx4s6xX1AgegpamvtCkLm5/view",
+  "aka": "WVU"
+ }
+]

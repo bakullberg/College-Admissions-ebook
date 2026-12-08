@@ -1909,6 +1909,8 @@
       
         
       
+        
+      
     
     
     
@@ -2209,6 +2211,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="The Common Data Set">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-college-selection-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagram: College Selection Profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -2752,6 +2771,25 @@ Learning Objective: Students will select the research tool best suited to a give
 </tbody>
 </table>
 <p>Two cautions apply. Not every college publishes a CDS, and the most recent one may describe the class that entered a year or two ago. Still, it's the best single source for a college's admissions numbers. It's also where you'll find the class-size data Chapter 3 recommended checking.</p>
+<p>Item C7 is the most revealing part of Section C. There, each college rates 18 factors, from course rigor and GPA to essays, legacy and demonstrated interest, as Very Important, Important, Considered or Not Considered. Two colleges with similar admit rates can choose students in very different ways. The MicroSim below puts C7 and the rest of Section C on one screen for 71 colleges. Search for a college, then click any factor to see how all 71 rate it.</p>
+<h4 id="diagram-college-selection-profile">Diagram: College Selection Profile<a class="headerlink" href="#diagram-college-selection-profile" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/college-selection-profile/main.html" width="100%" height="682px" scrolling="no"></iframe>
+
+<details>
+<summary>College Selection Profile</summary>
+<p>Type: microsim
+<strong>sim-id:</strong> college-selection-profile<br/>
+<strong>Library:</strong> p5.js<br/>
+<strong>Status:</strong> Built</p>
+<p>Purpose: Show how a real college says it chooses students, straight from its Common Data Set, and let students compare that profile with other colleges.</p>
+<p>Bloom Level: Analyze (L4)
+Bloom Verb: interpret, compare
+Learning Objective: Students will interpret a college's Common Data Set admission factors and compare how two or more colleges weigh academic and personal factors.</p>
+<p>Data: data.json holds section C of the Common Data Set for 71 colleges (42 public flagships, Arizona State and 28 private colleges): applicants and admits (C1), the 18 factor ratings (C7), test policy (C8A), share submitting scores and middle 50% ranges (C9), and early decision and early action (C21–C22). Sources are listed on the MicroSim's lesson page.</p>
+<p>Layout: Three cards (admit rate, SAT/ACT policy, early rounds); four columns sorting the 18 factors into Very Important, Important, Considered and Not Considered, with academic factors edged orange and personal factors edged purple; a "What stands out" summary; and a bar placing the student's score against the college's middle 50% range.</p>
+<p>Controls: a search box that filters the college list (matches names and nicknames such as UVA), a college dropdown, an SAT/ACT/No score dropdown, and a score input.</p>
+<p>Interaction: Clicking a factor replaces the summary with a bar showing how many of the 71 colleges put that factor in each column, this college outlined, plus the share of publics and privates that rate it Very Important or Important.</p>
+</details>
 <h3 id="graduation-rate">Graduation Rate<a class="headerlink" href="#graduation-rate" title="Permanent link">&para;</a></h3>
 <p>A college's <strong>graduation rate</strong> is the percentage of students who start there as first-time, full-time students and finish a bachelor's degree within a set time. The standard federal measure uses <strong>six years</strong>, which is 150% of the normal four. Many colleges also report a four-year rate, which is usually lower. The College Scorecard uses a broader measure: the share of <em>all</em> entering students, full-time and part-time, who finish within <strong>eight years</strong>. Its numbers won't match a college's six-year rate, so compare colleges using the same source.</p>
 <p>Graduation rate matters because a college you start but don't finish costs time and money without giving you the degree. A high rate suggests that students are well supported, can get the classes they need, and can afford to stay. A low rate isn't automatically a dealbreaker, since colleges that serve many working or part-time students often have lower rates for reasons beyond the college's control. But it's a reason to ask questions. When you compare, look at the <strong>four-year rate</strong> too. A college where most students take five or six years to finish costs you an extra year or two of tuition and living expenses.</p>

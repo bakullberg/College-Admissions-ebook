@@ -1,0 +1,61 @@
+{
+  "title": "College Selection Profile",
+  "creator": "Beth Kullberg",
+  "subject": "College Admissions",
+  "description": "Pick a college and see how it says it chooses students, from its own Common Data Set: admit rate, test policy, early rounds, and how much each of 18 admission factors matters.",
+  "date": "2026-12-08",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://bakullberg.github.io/College-Admissions-ebook/sims/college-selection-profile/",
+  "educational": {
+    "gradeLevel": ["11", "12"],
+    "subjectArea": "College Admissions",
+    "topic": "College Selection Profile",
+    "learningObjectives": [
+      "Students will interpret a college's Common Data Set admission factors and compare how two or more colleges weigh academic and personal factors."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomsVerbs": ["interpret", "compare"],
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Chapter 2: How Colleges Evaluate Applicants",
+      "Chapter 4: Researching Your List"
+    ]
+  },
+  "technical": {
+    "framework": "p5.js",
+    "canvasDimensions": { "width": "responsive", "height": 674 },
+    "responsive": true,
+    "dependencies": ["p5.js"],
+    "accessibility": { "hasAltText": true, "keyboardNavigable": false }
+  },
+  "userInterface": {
+    "controls": [
+      "College search box",
+      "College dropdown (71 colleges, filtered by the search)",
+      "Score type dropdown (SAT, ACT, No score)",
+      "Score input",
+      "Clickable factor chips"
+    ]
+  },
+  "pedagogical": {
+    "teachingStrategy": "Interactive exploration and comparison",
+    "keyQuestions": [
+      "Which factors does this college rate Very Important?",
+      "How many personal factors count, and what does that say about holistic review?",
+      "Does this college consider demonstrated interest, interviews, or legacy?"
+    ],
+    "commonMisconceptions": [
+      "Every selective college weighs the same factors the same way.",
+      "Demonstrated interest matters everywhere.",
+      "A middle 50% range at a test-optional college describes all enrolled students."
+    ],
+    "assessmentOpportunities": [
+      "Students read a new college's C7 table, identify its Very Important factors, and adjust an application plan accordingly."
+    ]
+  },
+  "dataSources": "Common Data Set section C for 71 colleges (42 public flagships, Arizona State, 28 private colleges), stored in data.json; see the lesson page for links.",
+  "chapter": "04-researching-your-list"
+}
