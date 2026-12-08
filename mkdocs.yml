@@ -270,6 +270,7 @@ extra_css:
 # Custom JavaScript — uncomment once a corresponding file exists
 extra_javascript:
   - js/reading-progress.js
+  - js/anchor-fix.js
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
