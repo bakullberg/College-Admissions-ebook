@@ -19,7 +19,7 @@ It's written to you, the student, and it assumes you're starting from zero. Pare
 ## Where to Start
 
 - **In 9th, 10th or 11th grade?** Start with [Before Senior Year: Building Your Transcript](chapters/00-before-senior-year/index.md). Most of what colleges read is built before senior year, and that chapter shows you how to plan it.
-- **Want the whole process in one place?** Use the interactive [Master Checklist](master-checklist.md) to check off every step from junior spring to move-in.
+- **Want the whole process in one place?** Use the interactive [Master Checklist](master-checklist.md) to check off every step from 9th grade to move-in.
 - **Just getting started?** Read [The College Landscape and Application Rounds](chapters/01-college-landscape-and-rounds/index.md) for a map of the whole process, then do the five first steps at the end of [Getting Organized](chapters/05-getting-organized/index.md).
 - **Have a deadline coming up?** Jump straight to the chapter you need. Every chapter stands on its own.
 - **Holding an award letter?** Go to [Comparing Award Letters](chapters/16-comparing-award-letters/index.md).

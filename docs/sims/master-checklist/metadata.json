@@ -11,6 +11,8 @@
   "identifier": "https://bakullberg.github.io/College-Admissions-ebook/sims/master-checklist/",
   "educational": {
     "gradeLevel": [
+      "9",
+      "10",
       "11",
       "12"
     ],
